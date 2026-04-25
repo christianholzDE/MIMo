@@ -1,11 +1,9 @@
 from setuptools import setup
-import pkg_resources
 
 with open('requirements.txt') as requirements_txt:
     install_requires = [
-        str(requirement)
-        for requirement
-        in pkg_resources.parse_requirements(requirements_txt)
+        str(r).strip() for r in requirements_txt.read().splitlines()
+        if r.strip() and not r.strip().startswith('#')
     ]
 
 setup(
