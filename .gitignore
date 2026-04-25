@@ -9,3 +9,8 @@ mimoEnv/benchmarks
 mimoGrowth/log.txt
 test*
 models*
+# Datasets (too large for Git)
+*.h5
+*.hdf5
+*.npz
+datasets/
